@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 - Make the plugin compatible with the Content Security Policy
 
+### Fixed
+
+- Fewer SQL queries when generating inventory numbers, especially with the massive actions
+
 ## [2.10.1] - 2026-10-05
 
 ### Fixed
