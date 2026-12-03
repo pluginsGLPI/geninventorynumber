@@ -15,11 +15,19 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 - Make the plugin compatible with the Content Security Policy
 
+<<<<<<< HEAD
 ## [2.11.0] - 2026-10-05
 
 ### Added
 
 - GLPI 12 compatibility
+=======
+### Fixed
+
+- Fewer SQL queries when generating inventory numbers, especially with the massive actions
+
+## [2.10.1] - 2026-10-05
+>>>>>>> b1d348a (Perf: read the configuration once per request (#180))
 
 ### Fixed
 
