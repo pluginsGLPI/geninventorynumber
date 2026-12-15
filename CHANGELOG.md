@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- Fewer SQL queries when generating inventory numbers, especially with the massive actions
+
 ## [2.11.1] - 2026-12-04
 
 ### Added
@@ -14,10 +20,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Changed
 
 - Make the plugin compatible with the Content Security Policy
-
-### Fixed
-
-- Fewer SQL queries when generating inventory numbers, especially with the massive actions
 
 ## [2.11.0] - 2026-10-05
 
