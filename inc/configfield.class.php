@@ -58,13 +58,6 @@ class PluginGeninventorynumberConfigField extends CommonDBChild
 
     public static function getConfigFieldByItemType($itemtype)
     {
-<<<<<<< HEAD
-        $infos = getAllDataFromTable(getTableForItemType(self::class), ['itemtype' => $itemtype]);
-        if ($infos !== []) {
-            return array_pop($infos);
-        } else {
-            return $infos;
-=======
         return self::getRowsByItemtype()[$itemtype] ?? [];
     }
 
@@ -78,7 +71,6 @@ class PluginGeninventorynumberConfigField extends CommonDBChild
             foreach (getAllDataFromTable(self::getTable(), ['ORDER' => 'id']) as $row) {
                 self::$rows_by_itemtype[$row['itemtype']] = $row;
             }
->>>>>>> b1d348a (Perf: read the configuration once per request (#180))
         }
 
         return self::$rows_by_itemtype;
